@@ -1,26 +1,25 @@
 {
   "cat_name": "Saba",
   "robot_name": "scoopy",
-  "generated_at": "2026-11-28T16:59:09.301228-08:00",
+  "generated_at": "2026-11-29T04:51:40.507965-08:00",
   "weight_average": 9.7,
   "weight_min": 3.9,
   "weight_max": 10.4,
   "weight_trend": "gaining",
-  "weight_change": 0.31,
-  "weight_change_abs": 0.31,
-  "date_range_display": "Nov 21 - Nov 28, 2026",
+  "weight_change": 0.28,
+  "weight_change_abs": 0.28,
+  "date_range_display": "Nov 22 - Nov 28, 2026",
   "peak_hour_display": "6:00 AM",
   "date_range": {
-    "start": "Nov 21",
+    "start": "Nov 22",
     "end": "Nov 28, 2026",
-    "display": "Nov 21 - Nov 28, 2026"
+    "display": "Nov 22 - Nov 28, 2026"
   },
   "personality_traits": [
-    "Early Bird",
-    "Weekday Regular"
+    "Early Bird"
   ],
-  "total_visits": 22,
-  "visits_per_day": 3.3,
+  "total_visits": 23,
+  "visits_per_day": 3.5,
   "chart_data": [
     {
       "weekday": "Sun",
@@ -55,7 +54,7 @@
     {
       "weekday": "Sat",
       "display": "11/28",
-      "count": 1
+      "count": 2
     }
   ],
   "weight_history": [
@@ -89,7 +88,7 @@
     }
   ],
   "timing": {
-    "longest_gap": "13h 33m",
+    "longest_gap": "16h 32m",
     "shortest_gap": "43m"
   },
   "weight": {
@@ -97,7 +96,7 @@
     "min": 3.9,
     "max": 10.4,
     "trend": "gaining",
-    "change": 0.31
+    "change": 0.28
   },
   "peak_hour": {
     "hour": 6,
@@ -115,7 +114,7 @@
     "interruptions": 6
   },
   "output": {
-    "oz": 55.0,
-    "lbs": 3.4
+    "oz": 58.0,
+    "lbs": 3.6
   }
 }
