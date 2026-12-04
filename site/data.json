@@ -1,31 +1,26 @@
 {
   "cat_name": "Saba",
   "robot_name": "scoopy",
-  "generated_at": "2026-12-03T09:43:11.093250-08:00",
+  "generated_at": "2026-12-04T02:03:43.134243-08:00",
   "weight_average": 9.9,
   "weight_min": 9.5,
   "weight_max": 10.4,
   "weight_trend": "stable",
-  "weight_change": 0.01,
-  "weight_change_abs": 0.01,
-  "date_range_display": "Nov 26 - Dec 03, 2026",
-  "peak_hour_display": "11:00 PM",
+  "weight_change": -0.06,
+  "weight_change_abs": 0.06,
+  "date_range_display": "Nov 27 - Dec 03, 2026",
+  "peak_hour_display": "6:00 AM",
   "date_range": {
-    "start": "Nov 26",
+    "start": "Nov 27",
     "end": "Dec 03, 2026",
-    "display": "Nov 26 - Dec 03, 2026"
+    "display": "Nov 27 - Dec 03, 2026"
   },
   "personality_traits": [
-    "Early Bird"
+    "Evening Eliminator"
   ],
-  "total_visits": 26,
-  "visits_per_day": 3.8,
+  "total_visits": 27,
+  "visits_per_day": 4.1,
   "chart_data": [
-    {
-      "weekday": "Thu",
-      "display": "11/26",
-      "count": 2
-    },
     {
       "weekday": "Fri",
       "display": "11/27",
@@ -59,14 +54,10 @@
     {
       "weekday": "Thu",
       "display": "12/03",
-      "count": 1
+      "count": 4
     }
   ],
   "weight_history": [
-    {
-      "display": "11/26",
-      "weight": 9.6
-    },
     {
       "display": "11/27",
       "weight": 9.8
@@ -93,24 +84,24 @@
     },
     {
       "display": "12/03",
-      "weight": 9.9
+      "weight": 9.8
     }
   ],
   "timing": {
     "longest_gap": "16h 32m",
-    "shortest_gap": "17m"
+    "shortest_gap": "11m"
   },
   "weight": {
     "average": 9.9,
     "min": 9.5,
     "max": 10.4,
     "trend": "stable",
-    "change": 0.01
+    "change": -0.06
   },
   "peak_hour": {
-    "hour": 23,
+    "hour": 6,
     "count": 3,
-    "display": "11:00 PM"
+    "display": "6:00 AM"
   },
   "busiest_date": {
     "day_name": "Tuesday",
@@ -119,11 +110,11 @@
     "is_weekend": false
   },
   "robot_stats": {
-    "clean_cycles": 27,
-    "interruptions": 10
+    "clean_cycles": 28,
+    "interruptions": 14
   },
   "output": {
-    "oz": 65.0,
-    "lbs": 4.1
+    "oz": 68.0,
+    "lbs": 4.2
   }
 }
