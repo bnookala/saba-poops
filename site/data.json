@@ -1,36 +1,30 @@
 {
   "cat_name": "Saba",
   "robot_name": "scoopy",
-  "generated_at": "2026-12-06T21:43:37.598316-08:00",
+  "generated_at": "2026-12-07T13:16:46.136232-08:00",
   "weight_average": 9.8,
   "weight_min": 8.8,
   "weight_max": 10.3,
   "weight_trend": "losing",
-  "weight_change": -0.19,
-  "weight_change_abs": 0.19,
-  "date_range_display": "Nov 29 - Dec 06, 2026",
-  "peak_hour_display": "11:00 PM",
+  "weight_change": -0.2,
+  "weight_change_abs": 0.2,
+  "date_range_display": "Nov 30 - Dec 07, 2026",
+  "peak_hour_display": "9:00 AM",
   "date_range": {
-    "start": "Nov 29",
-    "end": "Dec 06, 2026",
-    "display": "Nov 29 - Dec 06, 2026"
+    "start": "Nov 30",
+    "end": "Dec 07, 2026",
+    "display": "Nov 30 - Dec 07, 2026"
   },
   "personality_traits": [
-    "Early Bird",
-    "Weekday Regular"
+    "Early Bird"
   ],
-  "total_visits": 29,
+  "total_visits": 28,
   "visits_per_day": 4.2,
   "chart_data": [
     {
-      "weekday": "Sun",
-      "display": "11/29",
-      "count": 1
-    },
-    {
       "weekday": "Mon",
       "display": "11/30",
-      "count": 3
+      "count": 1
     },
     {
       "weekday": "Tue",
@@ -61,13 +55,14 @@
       "weekday": "Sun",
       "display": "12/06",
       "count": 3
+    },
+    {
+      "weekday": "Mon",
+      "display": "12/07",
+      "count": 2
     }
   ],
   "weight_history": [
-    {
-      "display": "11/29",
-      "weight": 10.1
-    },
     {
       "display": "11/30",
       "weight": 9.9
@@ -95,6 +90,10 @@
     {
       "display": "12/06",
       "weight": 9.3
+    },
+    {
+      "display": "12/07",
+      "weight": 9.7
     }
   ],
   "timing": {
@@ -106,12 +105,12 @@
     "min": 8.8,
     "max": 10.3,
     "trend": "losing",
-    "change": -0.19
+    "change": -0.2
   },
   "peak_hour": {
-    "hour": 23,
-    "count": 3,
-    "display": "11:00 PM"
+    "hour": 9,
+    "count": 4,
+    "display": "9:00 AM"
   },
   "busiest_date": {
     "day_name": "Tuesday",
@@ -120,11 +119,11 @@
     "is_weekend": false
   },
   "robot_stats": {
-    "clean_cycles": 29,
-    "interruptions": 12
+    "clean_cycles": 28,
+    "interruptions": 11
   },
   "output": {
-    "oz": 72.0,
-    "lbs": 4.5
+    "oz": 70.0,
+    "lbs": 4.4
   }
 }
