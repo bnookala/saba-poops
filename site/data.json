@@ -1,36 +1,31 @@
 {
   "cat_name": "Saba",
   "robot_name": "scoopy",
-  "generated_at": "2026-12-11T20:56:59.128363-08:00",
-  "weight_average": 9.8,
+  "generated_at": "2026-12-12T15:35:31.512634-08:00",
+  "weight_average": 9.9,
   "weight_min": 8.8,
   "weight_max": 10.4,
   "weight_trend": "gaining",
   "weight_change": 0.44,
   "weight_change_abs": 0.44,
-  "date_range_display": "Dec 04 - Dec 11, 2026",
-  "peak_hour_display": "7:00 AM",
+  "date_range_display": "Dec 05 - Dec 12, 2026",
+  "peak_hour_display": "5:00 PM",
   "date_range": {
-    "start": "Dec 04",
-    "end": "Dec 11, 2026",
-    "display": "Dec 04 - Dec 11, 2026"
+    "start": "Dec 05",
+    "end": "Dec 12, 2026",
+    "display": "Dec 05 - Dec 12, 2026"
   },
   "personality_traits": [
     "Early Bird",
-    "Weekend Warrior"
+    "Weekday Regular"
   ],
-  "total_visits": 24,
-  "visits_per_day": 3.5,
+  "total_visits": 22,
+  "visits_per_day": 3.4,
   "chart_data": [
-    {
-      "weekday": "Fri",
-      "display": "12/04",
-      "count": 1
-    },
     {
       "weekday": "Sat",
       "display": "12/05",
-      "count": 5
+      "count": 1
     },
     {
       "weekday": "Sun",
@@ -60,17 +55,18 @@
     {
       "weekday": "Fri",
       "display": "12/11",
-      "count": 3
+      "count": 4
+    },
+    {
+      "weekday": "Sat",
+      "display": "12/12",
+      "count": 2
     }
   ],
   "weight_history": [
     {
-      "display": "12/04",
-      "weight": 10.3
-    },
-    {
       "display": "12/05",
-      "weight": 9.6
+      "weight": 9.7
     },
     {
       "display": "12/06",
@@ -95,36 +91,40 @@
     {
       "display": "12/11",
       "weight": 10.2
+    },
+    {
+      "display": "12/12",
+      "weight": 9.9
     }
   ],
   "timing": {
     "longest_gap": "13h 17m",
-    "shortest_gap": "42m"
+    "shortest_gap": "1h 16m"
   },
   "weight": {
-    "average": 9.8,
+    "average": 9.9,
     "min": 8.8,
     "max": 10.4,
     "trend": "gaining",
     "change": 0.44
   },
   "peak_hour": {
-    "hour": 7,
+    "hour": 17,
     "count": 3,
-    "display": "7:00 AM"
+    "display": "5:00 PM"
   },
   "busiest_date": {
-    "day_name": "Saturday",
-    "display": "12/05",
-    "count": 5,
-    "is_weekend": true
+    "day_name": "Tuesday",
+    "display": "12/08",
+    "count": 4,
+    "is_weekend": false
   },
   "robot_stats": {
-    "clean_cycles": 24,
-    "interruptions": 11
+    "clean_cycles": 22,
+    "interruptions": 12
   },
   "output": {
-    "oz": 60.0,
-    "lbs": 3.8
+    "oz": 55.0,
+    "lbs": 3.4
   }
 }
